@@ -1,0 +1,1 @@
+Make a bootable sdcard for IDO-EVB6Y08
